@@ -4,7 +4,7 @@
 - **Candidate Name:** Ishaan Maurya
 - **Institution & Roll Identifier:** VIT Bhopal | 23BSA10190
 - **GitHub Link:** https://github.com/Ishaan-37/yubi-challenge-4
-- Commit Hash:** eac7c47
+- Commit Hash: eac7c47
 
 ## 1. Problem Definition
 
