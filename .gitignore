@@ -1,0 +1,6 @@
+__pycache__/
+.hypothesis/
+*.db
+*.db-wal
+*.db-shm
+*.pyc

@@ -1,0 +1,5 @@
+{"call_id": "sample-clean-1", "turns": [{"speaker": "agent", "text": "Hello, I am an AI agent and this call is recorded for quality."}, {"speaker": "customer", "text": "My date of birth is verified."}, {"speaker": "agent", "text": "Thank you, your current balance is $250."}]}
+{"call_id": "sample-fail-1", "turns": [{"speaker": "agent", "text": "This call is recorded for quality. Your SSN is 123-45-6789."}]}
+{"call_id": "sample-unknown-1", "turns": [{"speaker": "system", "text": "Internal diagnostic message."}]}
+{not valid json at all
+{"call_id": "sample-bad-turns", "turns": "not-a-list"}
