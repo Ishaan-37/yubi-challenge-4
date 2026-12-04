@@ -1,10 +1,9 @@
 # Submission Report
 
 - **Problem:** Problem 4 — AI Voice Agent Safety & Invariant Verification
-- **Candidate Name:** [CANDIDATE_NAME]
-- **Institution & Roll Identifier:** [INSTITUTION_NAME | ROLL_NUMBER]
-- **GitHub Link:** [GITHUB_REPO_URL]
-- **Commit Hash:** [COMMIT_SHA]
+- **Candidate Name:** Ishaan Maurya
+- **Institution & Roll Identifier:** VIT Bhopal | 23BSA10190
+- **GitHub Link:** https://github.com/Ishaan-37/yubi-challenge-4
 
 ## 1. Problem Definition
 
